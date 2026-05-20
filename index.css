@@ -1,0 +1,41 @@
+body{
+    text-align: center;
+   background-image: url(blackjack.webp);
+   color: white;
+   font-weight: bold;
+   
+   background-size: cover;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+
+h1{
+    color: goldenrod;
+}
+
+#message-el{
+    font-style: italic;
+}
+
+#btn{
+    width: 150px;
+ color: #016f32;
+ background-color: goldenrod;
+ padding: 10px 20px;
+ border-radius: 8px;
+ font-weight: bolder;
+ font-style: oblique;
+ border: none;
+ margin-bottom: 8px;
+}
+
+#new{
+    width: 150px;
+ color: #016f32;
+ background-color: goldenrod;
+ padding: 10px 20px;
+ border-radius: 8px;
+ font-weight: bolder;
+ font-style: oblique;
+ border: none;
+}
